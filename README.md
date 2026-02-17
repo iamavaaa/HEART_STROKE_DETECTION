@@ -8,7 +8,7 @@ A machine learning-powered web application for predicting **Heart Disease** and 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [About](#about)
 - [Features](#features)
@@ -32,13 +32,13 @@ According to the [World Health Organization](https://www.who.int/) (WHO), cardio
 
 ## Features
 
-- 🔐 **User Authentication** — Secure login/registration with hashed passwords
-- ❤️ **Heart Disease Prediction** — 13-parameter clinical risk assessment
-- 🧠 **Stroke Prediction** — 10-parameter lifestyle & health risk assessment
-- 📊 **Risk Scoring** — Probability-based percentage risk output
-- 💡 **Smart Recommendations** — Personalized health advice based on results
-- 🎨 **Modern UI** — Responsive, premium landing page and dashboard
-- 🔒 **Protected API** — All predictions require authentication
+-  **User Authentication** — Secure login/registration with hashed passwords
+-  **Heart Disease Prediction** — 13-parameter clinical risk assessment
+-  **Stroke Prediction** — 10-parameter lifestyle & health risk assessment
+-  **Risk Scoring** — Probability-based percentage risk output
+-  **Smart Recommendations** — Personalized health advice based on results
+-  **Modern UI** — Responsive, premium landing page and dashboard
+-  **Protected API** — All predictions require authentication
 
 ---
 
@@ -188,4 +188,3 @@ This project is for educational purposes.
 
 ---
 
-> Built with ❤️ using Flask & Scikit-learn
